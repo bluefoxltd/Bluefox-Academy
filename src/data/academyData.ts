@@ -96,9 +96,8 @@ export const ACADEMY_CONFIG = {
   ],
 };
 
-// Exact 35 Trending Courses in the 7x5 order from https://www.fita.in/ and user screenshot
+// Top Trending Courses at Blue Fox Academy (with Spoken English, IELTS, German, RPA, GST, and Swift removed)
 export const TRENDING_COURSE_LOGOS: TrendingLogoItem[] = [
-  // Row 1
   { name: 'Java', image: '/assets/fita/java.png', courseId: 'java-spring-boot-full-stack' },
   { name: 'Python', image: '/assets/fita/Python.webp', courseId: 'python-full-stack-django' },
   { name: 'Full Stack', image: '/assets/fita/Full-Stack.webp', courseId: 'mern-full-stack' },
@@ -106,7 +105,6 @@ export const TRENDING_COURSE_LOGOS: TrendingLogoItem[] = [
   { name: 'Data Science', image: '/assets/fita/data-science.png', courseId: 'data-science-ai-ml' },
   { name: 'Data Analytics', image: '/assets/fita/Data-Analytics-1.webp', courseId: 'data-analytics' },
   { name: 'Power BI', image: '/assets/fita/Power-BI.webp', courseId: 'power-bi-analytics' },
-  // Row 2
   { name: 'UI/UX', image: '/assets/fita/UI-UX.png', courseId: 'ui-ux-graphic-design' },
   { name: 'Digital Marketing', image: '/assets/fita/Digital-Marketing.png', courseId: 'digital-marketing-seo' },
   { name: 'AWS', image: '/assets/fita/aws.png', courseId: 'aws-cloud-devops' },
@@ -114,29 +112,20 @@ export const TRENDING_COURSE_LOGOS: TrendingLogoItem[] = [
   { name: 'Microsoft Azure', image: '/assets/fita/microsoft-azure.png', courseId: 'aws-cloud-devops' },
   { name: 'Salesforce', image: '/assets/fita/Salesforce.png', courseId: 'aws-cloud-devops' },
   { name: 'CCNA', image: '/assets/fita/CCNA.png', courseId: 'ethical-hacking-cybersecurity' },
-  // Row 3
   { name: 'Software Testing', image: '/assets/fita/Software-Testing.webp', courseId: 'qa-software-testing' },
   { name: 'Selenium', image: '/assets/fita/Selenium.webp', courseId: 'selenium-automation' },
   { name: 'Cyber Security', image: '/assets/fita/Cyber-Security.webp', courseId: 'ethical-hacking-cybersecurity' },
   { name: 'Ethical Hacking', image: '/assets/fita/Ethical-Hacking.png', courseId: 'ethical-hacking-cybersecurity' },
-  { name: 'Spoken English', image: '/assets/fita/Spoken-English-1.webp', courseId: 'accounting-tally-office-it' },
-  { name: 'IELTS', image: '/assets/fita/IELTS-Course-1.webp', courseId: 'accounting-tally-office-it' },
-  { name: 'German', image: '/assets/fita/German.webp', courseId: 'accounting-tally-office-it' },
-  // Row 4
-  { name: 'RPA', image: '/assets/fita/RPA.webp', courseId: 'qa-software-testing' },
   { name: 'AngularJS', image: '/assets/fita/angularjs.png', courseId: 'mern-full-stack' },
   { name: 'React', image: '/assets/fita/react.png', courseId: 'mern-full-stack' },
   { name: 'Node JS', image: '/assets/fita/nodejs.png', courseId: 'mern-full-stack' },
   { name: 'MEAN Stack', image: '/assets/fita/MEAN.webp', courseId: 'mern-full-stack' },
   { name: 'MERN Stack', image: '/assets/fita/MERN.webp', courseId: 'mern-full-stack' },
   { name: 'Excel', image: '/assets/fita/excel-logo.png', courseId: 'accounting-tally-office-it' },
-  // Row 5
   { name: 'Flutter', image: '/assets/fita/flutter.webp', courseId: 'flutter-mobile-app' },
   { name: 'Gen AI', image: '/assets/fita/Gen-AI.webp', courseId: 'generative-ai' },
-  { name: 'Swift', image: '/assets/fita/swift-developer.webp', courseId: 'flutter-mobile-app' },
   { name: 'Android', image: '/assets/fita/android.webp', courseId: 'flutter-mobile-app' },
   { name: 'Data Engineering', image: '/assets/fita/Data-Engineering.webp', courseId: 'data-engineering' },
-  { name: 'GST', image: '/assets/fita/GST.webp', courseId: 'accounting-tally-office-it' },
   { name: 'Tally', image: '/assets/fita/Tally.webp', courseId: 'accounting-tally-office-it' },
 ];
 
@@ -1488,7 +1477,7 @@ export const COURSES: Course[] = [
   {
     id: 'accounting-tally-office-it',
     slug: 'accounting-tally-advanced-excel-internship',
-    title: 'Tally Prime, GST/VAT, Advanced Excel & Office IT Course with Internship',
+    title: 'Tally Prime, Advanced Excel & Office IT Course with Internship',
     shortTitle: 'Tally & Advanced Excel Course',
     category: 'Accounting & Foundation IT',
     trainingDuration: '2 Months Practical Training',
@@ -1500,7 +1489,7 @@ export const COURSES: Course[] = [
     learnersTrained: '1,850+',
     level: 'Beginner to Professional',
     deliveryModes: 'Itahari · Dharan',
-    tagline: 'Master MS Office Suite, Advanced Excel MIS Dashboards, Tally Prime ERP, VAT/GST/TDS accounting, and professional communication.',
+    tagline: 'Master MS Office Suite, Advanced Excel MIS Dashboards, Tally Prime ERP, VAT/TDS accounting, and professional reporting.',
     overview:
       'Designed for commerce students, banking aspirants, and office professionals in Itahari and Dharan. Gain complete fluency in Advanced Excel formulas & pivot dashboards, computerized accounting with Tally Prime, and a 1-month practical accounting internship after training.',
     internshipProjectTitle: 'Full Fiscal Year Company Books, Inventory, Payroll & Tax Return Simulation',
@@ -1508,7 +1497,7 @@ export const COURSES: Course[] = [
       'Automated Excel MIS financial dashboard with XLOOKUP & Pivot Tables',
       'Complete Tally Prime company ledger and Post-Training Internship Certificate',
     ],
-    toolsCovered: ['Tally Prime ERP', 'Advanced MS Excel', 'GST / Nepal VAT & TDS', 'MS Word & PowerPoint'],
+    toolsCovered: ['Tally Prime ERP', 'Advanced MS Excel', 'Nepal VAT & TDS', 'MS Word & PowerPoint'],
     careerRoles: ['Accountant / Finance Executive', 'MIS Data Executive', 'Office Administrator'],
     accentColor: '#0284C7',
     iconKey: 'calculator',
@@ -1528,7 +1517,7 @@ export const COURSES: Course[] = [
         title: 'Tally Prime ERP, Inventory, Payroll, Tax & Post-Training Internship',
         hours: '50 Hours',
         topics: [
-          'Voucher entry, bank reconciliation, VAT/GST/TDS entries, and 1-month practical internship',
+          'Voucher entry, bank reconciliation, VAT/TDS entries, and 1-month practical internship',
         ],
       },
     ],

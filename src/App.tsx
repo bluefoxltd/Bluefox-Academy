@@ -125,15 +125,6 @@ const RECOMMENDED_SIDEBAR_TABS = [
   },
 ];
 
-const ACCREDITATION_LOGOS = [
-  { name: 'ISO Certified', image: '/assets/fita/iso.png' },
-  { name: 'ISTQB', image: '/assets/fita/istqb.png' },
-  { name: 'British Council', image: '/assets/fita/british-council.png' },
-  { name: 'Pearson VUE', image: '/assets/fita/pearson-uue.png' },
-  { name: 'Oracle', image: '/assets/fita/oracle.png' },
-  { name: 'Microsoft', image: '/assets/fita/microsoft.png' },
-];
-
 export default function App() {
   const [currentPage, setCurrentPage] = useState<PageView>('home');
   const [selectedCourse, setSelectedCourse] = useState<Course>(COURSES[0]);
@@ -932,33 +923,9 @@ export default function App() {
                       <strong>UI UX &amp; Graphic Design:</strong> Learn user interface and user experience design in Figma along with visual communication in Photoshop, Illustrator, InDesign, and Premiere Pro.
                     </li>
                     <li>
-                      <strong>Tally &amp; Advanced Excel:</strong> Manage financial accounts, VAT/GST/TDS compliance, inventory, pivot tables, macros, and MIS financial reports.
+                      <strong>Tally &amp; Advanced Excel:</strong> Manage financial accounts, Nepal VAT &amp; TDS compliance, inventory, pivot tables, macros, and MIS financial reports.
                     </li>
                   </ul>
-                </div>
-
-                {/* FITA Accreditations Section with original downloaded FITA accreditation logos */}
-                <div className="text-center space-y-6 pt-2">
-                  <h3 className="font-display text-2xl font-extrabold text-slate-900">
-                    Accreditations
-                  </h3>
-                  <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5 items-center">
-                    {ACCREDITATION_LOGOS.map((acc, i) => (
-                      <div
-                        key={i}
-                        className="bg-white rounded-xl border border-slate-200 p-4 shadow-2xs flex items-center justify-center h-20"
-                      >
-                        <img
-                          src={acc.image}
-                          alt={acc.name}
-                          width={160}
-                          height={54}
-                          referrerPolicy="no-referrer"
-                          className="max-h-12 w-auto object-contain"
-                        />
-                      </div>
-                    ))}
-                  </div>
                 </div>
               </div>
             </section>
