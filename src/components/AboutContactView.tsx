@@ -221,7 +221,7 @@ export const AboutContactView: React.FC = () => {
             <EnquiryFormCard
               defaultActionType="Course Enquiry"
               title="Send an Enquiry (+977 Nepal)"
-              subtitle="Fill out your details below to connect immediately with Blue Fox Academy on WhatsApp (+977-9702755605)."
+              subtitle="Fill out your details below to connect immediately with Blue Fox Academy on WhatsApp (+977 9802755605)."
             />
           </div>
         </div>

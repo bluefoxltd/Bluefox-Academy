@@ -156,7 +156,7 @@ export const BranchesView: React.FC = () => {
             <EnquiryFormCard
               defaultActionType="Branch Visit"
               title="Book a Free Demo Class or Campus Visit"
-              subtitle="Choose Itahari Head Office or Dharan Branch and connect with our team on WhatsApp (+977-9702755605)."
+              subtitle="Choose Itahari Head Office or Dharan Branch and connect with our team on WhatsApp (+977 9802755605)."
             />
           </div>
         </div>

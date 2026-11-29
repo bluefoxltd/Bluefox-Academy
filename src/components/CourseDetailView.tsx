@@ -396,7 +396,7 @@ export const CourseDetailView: React.FC<CourseDetailViewProps> = ({
               defaultCourse={course.title}
               defaultActionType="Course Enrollment"
               title={`Enroll in ${course.shortTitle}`}
-              subtitle="Submit your +977 number to receive fee details and reserve your seat on WhatsApp (+977-9702755605)."
+              subtitle="Submit your +977 number to receive fee details and reserve your seat on WhatsApp (+977 9802755605)."
             />
 
             <div className="bg-white rounded-xl border border-slate-200 p-5 space-y-3 shadow-2xs">

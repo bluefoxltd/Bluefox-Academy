@@ -631,12 +631,12 @@ export default function App() {
                     </div>
                   </div>
 
-                  {/* Right 4 Columns: +977 Enquiry Form redirecting to WhatsApp +977-9702755605 */}
+                  {/* Right 4 Columns: +977 Enquiry Form redirecting to WhatsApp +977 9802755605 */}
                   <div className="lg:col-span-4">
                     <EnquiryFormCard
                       defaultActionType="Course Enquiry"
                       title="Enquire for Training & Internship"
-                      subtitle="Use country code +977 to connect directly with our Itahari Head Office & Dharan Branch on WhatsApp (+977-9702755605)."
+                      subtitle="Use country code +977 to connect directly with our Itahari Head Office & Dharan Branch on WhatsApp (+977 9802755605)."
                     />
                   </div>
                 </div>
@@ -972,12 +972,12 @@ export default function App() {
         onSelectCourse={handleSelectCourse}
       />
 
-      {/* Floating WhatsApp Quick Action Button (+977-9702755605) */}
+      {/* Floating WhatsApp Quick Action Button (+977 9802755605) */}
       <a
         href={directWhatsAppUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat on WhatsApp +977-9702755605"
+        aria-label="Chat on WhatsApp +977 9802755605"
         className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-[#0a64a5] hover:bg-[#0077FF] text-white text-xs sm:text-sm font-bold shadow-xl border border-white/20 transition-colors"
       >
         <MessageCircle className="w-5 h-5" />

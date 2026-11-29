@@ -36,7 +36,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
           defaultCourse={defaultCourse}
           defaultActionType="Course Enquiry"
           title="Enquire or Enroll at Blue Fox Academy"
-          subtitle="Select your course and preferred branch (Itahari Head Office or Dharan Branch) to connect on WhatsApp (+977-9702755605)."
+          subtitle="Select your course and preferred branch (Itahari Head Office or Dharan Branch) to connect on WhatsApp (+977 9802755605)."
         />
       </div>
     </div>
